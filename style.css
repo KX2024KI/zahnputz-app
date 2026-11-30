@@ -1,0 +1,206 @@
+:root{font-family:"Trebuchet MS","Segoe UI",sans-serif;color:#35535a;background:#f7fbf8;font-synthesis:none;--mint:#77bcac;--encre:#35535a;--ombre:0 9px 25px #3762590b}
+*{box-sizing:border-box}
+body{margin:0;min-width:280px;background:radial-gradient(ellipse at 5% 0,#e2f4ec 0,transparent 50%),radial-gradient(ellipse at 100% 75%,#fdf1d7 0,transparent 48%),#f7fbf8}
+button,input,select{font:inherit}
+button{-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer;color:inherit;border:0}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid #426f86;outline-offset:4px}
+button:disabled{opacity:.45;cursor:default}
+button:not(:disabled):active{transform:scale(.97)}
+button,.halteknopf{user-select:none;-webkit-user-select:none}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.icon{width:54px;height:54px;flex-shrink:0}
+.tier,.motiv{max-width:100%}
+#app{max-width:520px;margin:auto;min-height:100svh;padding:env(safe-area-inset-top) 22px env(safe-area-inset-bottom);position:relative}
+.kopf{position:relative;padding-top:31px;margin-bottom:27px}
+.marke{display:flex;gap:7px;align-items:center;font-size:10px;letter-spacing:2px;font-weight:800;color:#678b84;height:29px}
+.marke .icon{width:34px;height:34px;transform:rotate(-22deg)}
+h1{font-size:32px;line-height:1.15;letter-spacing:-1.2px;margin:30px 0 9px;font-weight:800;color:#31565a}
+.kopf p{font-size:15px;margin:0;color:#6b8384;line-height:1.55}
+.elterntor{position:absolute;right:0;top:24px;width:48px;height:48px;background:#ffffffbd;border:1px solid #e0ebe5;border-radius:50%;padding:12px;color:#8ca49d}
+.elterntor.halteknopf{position:absolute}
+.elterntor .icon{width:23px;height:23px}
+.halteknopf{position:relative;touch-action:none;overflow:hidden;-webkit-touch-callout:none}
+.halterand{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:conic-gradient(#527c72 calc(var(--hold,0)*1turn),transparent 0);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;padding:5px}
+.kinder{display:grid;gap:18px}
+.kindkarte{border-radius:31px;padding:16px 22px 17px;min-height:218px;display:grid;grid-template-columns:134px 1fr 36px;grid-template-rows:1fr 1fr;align-items:center;text-align:left;background:color-mix(in srgb,var(--kindfarbe) 17%,white);border:2px solid color-mix(in srgb,var(--kindfarbe) 29%,white);box-shadow:var(--ombre);position:relative;animation:ankommen .5s both;animation-delay:var(--verzoegerung)}
+.tierkreis{grid-row:span 2;border-radius:50%;width:133px;height:148px;display:grid;place-items:center;align-self:center;background:color-mix(in srgb,var(--kindfarbe) 12%,white)}
+.tierkreis .tier{width:145px}
+.kindname{font-size:23px;font-weight:800;align-self:end;margin-bottom:8px;padding-left:16px;overflow-wrap:anywhere;grid-column:2/4}
+.sternglas{grid-row:2;grid-column:2;display:flex;align-items:center;padding-left:13px;position:relative;align-self:start}
+.sternglas>.icon{width:42px;height:51px}
+.sternglas>span{display:flex;gap:6px;align-items:center;font-size:21px;font-weight:800}
+.sternglas>span .icon{width:20px;height:20px;color:#d6ab4c}
+.glasfuellung{display:none}
+.loskreis{grid-row:2;grid-column:3;background:#fff9;border-radius:50%;padding:9px;width:35px;height:35px;align-self:start;margin-top:5px;color:#6a998e}
+.loskreis .icon{width:17px;height:17px}
+.startdeko{display:flex;align-items:center;justify-content:center;gap:19px;margin:35px 0 29px;color:#81958e}
+.startdeko span{font-size:14px;line-height:1.6;text-align:center}
+.startdeko .icon{width:37px;height:37px;color:#e9c96f}
+.startdeko>.icon:last-child{color:#ddaabd;transform:rotate(16deg)}
+footer{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;align-items:center;font-size:11px;color:#80978e;padding:13px 0 23px;letter-spacing:.2px}
+.statuspunkt{width:6px;height:6px;border-radius:50%;background:#b1c4bb}
+.statuspunkt.bereit{background:#74ad95}
+.testbadge{width:100%;text-align:center;font-size:12px;color:#916aa1;margin-top:5px}
+.bildknopf{border-radius:24px;min-width:96px;min-height:96px;padding:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:#fff;box-shadow:var(--ombre);font-weight:700;font-size:13px}
+.bildknopf span{line-height:1.25}
+.navknopf{position:absolute;right:0;top:18px;box-shadow:none;background:transparent;min-width:96px;min-height:96px;width:96px;padding:15px;transform:translate(13px,-13px)}
+.navknopf .icon{width:32px;height:32px}
+.navknopf span{font-size:11px}
+.profilzeile{display:flex;align-items:center;gap:20px;border-radius:21px;background:color-mix(in srgb,var(--kindfarbe) 13%,white);padding:7px 15px;margin-top:-8px;margin-bottom:18px;height:65px;font-size:13px;color:#6b8384}
+.profilzeile>.tier{width:53px;height:53px}
+.profilzeile span{display:flex;align-items:center;gap:5px}
+.profilzeile span:nth-child(2){font-size:20px;color:#526c6b;font-weight:800}
+.profilzeile .icon{width:22px;height:22px;color:#dfb653}
+.profilzeile span:last-child{margin-left:auto}
+.spiele{display:grid;gap:13px}
+.spielkarte{flex-direction:row;justify-content:flex-start;gap:17px;min-height:124px;padding:5px 24px;border:1px solid #ffffffb3;border-radius:25px}
+.spielkarte>.tier,.spielkarte>.motiv{width:105px;height:112px}
+.spielkarte span{font-size:21px;font-weight:800}
+.freund{background:#e4f1e7}
+.glitzer{background:#fff1d2}
+.reise{background:#eae7f6}
+.menue-unten{display:grid;grid-template-columns:1.65fr 1fr;gap:12px;margin-top:19px}
+.menue-unten .bildknopf{flex-direction:row;gap:12px;min-height:100px}
+.menue-unten .icon{width:44px;height:44px}
+.tonknopf{color:#72998c;background:#edf6f0}
+.albumknopf{background:#fff}
+.spielschirm{min-height:100svh;display:flex;flex-direction:column;padding:30px 0 14px}
+.spielkopf{display:flex;align-items:center;gap:10px;height:66px}
+.punkte{display:flex;justify-content:space-between;gap:5px;flex:1}
+.punkt{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid color-mix(in srgb,var(--punktfarbe) 55%,white);opacity:.5;transition:transform .3s}
+.punkt .icon{width:21px;height:21px;color:var(--punktfarbe)}
+.punkt.aktuell{opacity:1;transform:scale(1.17);border:3px solid var(--punktfarbe);background:conic-gradient(color-mix(in srgb,var(--punktfarbe) 26%,white) var(--fortschritt,0%),#fff 0);box-shadow:0 3px 12px #45614c13}
+.punkt.erledigt{opacity:1;background:color-mix(in srgb,var(--punktfarbe) 18%,white)}
+.restzeit{font-size:12px;color:#8a9a90;min-width:36px;text-align:right;font-variant-numeric:tabular-nums}
+.buehne{position:relative;display:grid;place-items:center;flex:1;min-height:265px;max-height:425px;margin:10px -3px 15px}
+.freundfigur{width:100%;position:relative;z-index:1;max-width:355px}
+.freundfigur>.tier{filter:drop-shadow(0 10px 0 #dbe5d54d)}
+.zeigesymbol{position:absolute;right:-1%;top:59%;width:73px;height:73px;background:#fffffff0;border:3px solid currentColor;border-radius:50%;padding:12px;box-shadow:0 5px 16px #67897911}
+.zeigesymbol>.icon{width:100%;height:100%}
+.bodenfleck{position:absolute;bottom:0;background:#e5eee2;border-radius:50%;width:80%;height:29px}
+.bereichband{display:flex;align-items:center;gap:10px;border-radius:25px;border:2px solid color-mix(in srgb,var(--abschnitt) 70%,white);background:color-mix(in srgb,var(--abschnitt) 15%,white);padding:14px 12px;min-height:113px}
+.bereichsymbol{width:48px;height:48px;flex-shrink:0;color:var(--abschnitt)}
+.bereichsymbol .icon{width:48px;height:48px}
+.mund-bild{width:86px;height:70px;flex-shrink:0}
+.bereichtext{display:flex;flex-direction:column;gap:6px;font-size:11px;line-height:1.4;color:#788580}
+.bereichtext strong{font-size:14px;color:#415e5f}
+.spielsteuerung{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:11px;margin-top:21px}
+.spielsteuerung .bildknopf{min-width:96px;min-height:108px;padding:12px 6px;font-size:11px}
+.spielsteuerung .icon{width:40px;height:40px}
+.pauseknopf{background:#75b8a6;color:white}
+.heimknopf{background:#edf0e9;color:#819087}
+.spielhinweis{font-size:12px;text-align:center;color:#809184;margin:15px 0 0;min-height:30px}
+.brosse{transform-box:fill-box;transform-origin:center;animation:putzen .52s ease-in-out infinite alternate}
+.brosse.kreis{animation:kreisen 1s linear infinite}
+.pausiert *{animation-play-state:paused!important}
+.pausiert .pauseknopf{background:#eacb7d;color:#52645d}
+.funkenspuren{position:absolute;top:9%;width:90%;display:flex;justify-content:space-between;color:#ebce7a}
+.funkenspuren .icon{width:29px;height:29px;animation:funkeln 1.4s infinite alternate}
+.funkenspuren .icon:last-child{margin-top:63px}
+.zzz{animation:funkeln 2s infinite alternate}
+.reisewelt{width:100%;height:100%;min-height:300px;position:relative;overflow:hidden;border-radius:35px;isolation:isolate}
+.weltname{position:absolute;top:17px;left:21px;font-size:12px;letter-spacing:.6px;color:#7c8f94;z-index:2}
+.panorama{position:absolute;bottom:0;left:0;width:200%;display:flex;animation:reise 16s linear infinite}
+.panorama .landschaft{width:50%;flex-shrink:0}
+.reisegast{position:absolute;width:68%;left:14%;top:14%;animation:wippen 1.8s ease-in-out infinite alternate}
+.hallo{position:absolute;right:-1%;top:3%;border-radius:15px 15px 15px 2px;background:white;padding:9px 13px;font-size:14px;font-weight:800;color:#748c88}
+.winkhand{position:absolute;right:-5%;top:45%;width:51px;transform-origin:bottom center;animation:winken .6s ease-in-out infinite alternate}
+.winkhand .icon{width:51px;height:51px}
+.reisefreund{position:absolute;bottom:5px;left:5px;width:32%;filter:drop-shadow(0 5px 0 #7da7a122)}
+.belohnung{min-height:100svh;text-align:center;padding:32px 0 25px;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden}
+.gewinnstern{color:#e9c364}
+.gewinnstern .icon{width:62px;height:62px;animation:wippen 1s infinite alternate}
+.belohnung h1{font-size:30px;margin-top:14px}
+.belohnung>p{font-size:14px;color:#7b9185;margin:0}
+.strahlefreund{width:270px;max-width:78%;margin:10px auto 0}
+.abklatschen{min-width:160px;min-height:118px;background:#e1f2e7;border:2px solid #cbe5d5;margin-top:14px;border-radius:30px;font-size:16px}
+.abklatschen .icon{width:62px;height:62px}
+.sternsumme{display:flex;align-items:center;gap:6px;margin:17px 0;font-size:19px;color:#9a945d}
+.sternsumme .icon{width:26px;height:26px;color:#ddbc67}
+.neuesbild{display:flex;align-items:center;background:#fff8;border:2px solid #eee1b5;border-radius:20px;padding:3px 18px;gap:10px;font-size:12px;line-height:1.5;color:#7c8d80}
+.neuesbild>.motiv,.neuesbild>.tier{width:65px;height:65px}
+.konfetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.konfetti i{position:absolute;width:9px;height:15px;border-radius:3px;left:calc(4% + var(--i)*4.4%);top:-25px;background:var(--farbe);animation:konfetti 3.8s calc(var(--i)*.085s) both}
+.glitzer{animation:funkeln 1.5s infinite alternate}
+.spielkarte.glitzer{animation:none}
+.singzahn{animation:singen .5s var(--versatz) infinite alternate;transform-box:fill-box;transform-origin:center}
+.albuminfo{font-size:13px;line-height:1.5;color:#8d8b68;background:#fcf3d9;border-radius:17px;padding:15px;margin:0 0 19px}
+.albumraster{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.sammelkarte{margin:0;background:#fff;border:1px solid #e9ece2;border-radius:20px;padding:8px 5px 11px;text-align:center;box-shadow:var(--ombre)}
+.sammelkarte svg{width:100%;height:90px}
+.sammelkarte figcaption{font-size:11px;color:#84928a;margin-top:6px}
+.sammelkarte.fehlt{background:#edf0e9;border:1px dashed #c7d1c6;box-shadow:none}
+.sammelkarte.fehlt svg{filter:grayscale(1);opacity:.65}
+.sammelkarte.fehlt svg *{fill:none;stroke:#aabbb0;stroke-width:3}
+.sammelkarte.gesammelt{border-color:#dfd9ba}
+.elternbereich{padding-bottom:15px}
+.elternnotiz{font-size:14px;line-height:1.6;color:#71847b}
+.elternbereich fieldset{margin:25px 0;padding:18px 12px 14px;border:1px solid #cbded1;border-radius:25px;background:#fff8;min-width:0}
+.elternbereich legend{font-weight:800;display:flex;align-items:center;gap:8px;font-size:18px}
+.elternbereich legend .tier{width:45px;height:45px}
+.elternbereich label{font-size:14px;font-weight:700;display:block;margin:10px 0 15px}
+.elternbereich input,.elternbereich select{display:block;width:100%;margin-top:8px;padding:14px 12px;min-height:52px;border:1px solid #bacfc2;border-radius:12px;color:#35535a;background:white}
+.feldtitel{font-size:14px;font-weight:700;margin:21px 0 10px}
+.tierwahl,.farbwahl{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.tierwahl .bildknopf,.farbwahl .bildknopf{min-width:0;min-height:100px;padding:6px;box-shadow:none;border:2px solid transparent}
+.tierwahl .tier{width:65px;height:65px}
+.tierwahl .ausgewaehlt{border-color:#77bcac;background:#e6f3ed}
+.farbwahl .bildknopf{min-height:96px}
+.farbwahl .bildknopf>span:last-child{font-size:10px}
+.farbpunkt{width:48px;height:48px;border-radius:50%;font-size:29px;color:#fff;display:grid;place-items:center}
+.elternaktionen{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.elternaktionen .bildknopf{font-size:12px;box-shadow:none;border:1px solid #d9e5db;background:#f2f8f2}
+.elternaktionen .icon{width:37px;height:37px}
+.notice{position:fixed;bottom:10px;left:12px;right:12px;max-width:490px;margin:auto;border-radius:16px;padding:16px;background:#fff0cc;color:#745d34;box-shadow:0 4px 25px #26392c30;font-size:13px;line-height:1.5;z-index:20}
+button span{pointer-events:none}
+button svg{pointer-events:none}
+@keyframes putzen{from{transform:translateX(-17px) rotate(-3deg)}
+to{transform:translateX(17px) rotate(3deg)}
+}
+@keyframes kreisen{0%{transform:translate(0,-4px) rotate(-4deg)}
+25%{transform:translate(8px,0)}
+50%{transform:translate(0,4px) rotate(4deg)}
+75%{transform:translate(-8px,0)}
+100%{transform:translate(0,-4px) rotate(-4deg)}
+}
+@keyframes funkeln{from{opacity:.45}
+to{opacity:1}
+}
+@keyframes reise{to{transform:translateX(-50%)}
+}
+@keyframes winken{from{transform:rotate(-15deg)}
+to{transform:rotate(18deg)}
+}
+@keyframes wippen{from{transform:translateY(-3px) rotate(-2deg)}
+to{transform:translateY(4px) rotate(2deg)}
+}
+@keyframes konfetti{0%{transform:translateY(-20px) rotate(0)}
+100%{transform:translateY(100svh) rotate(380deg);opacity:0}
+}
+@keyframes ankommen{from{opacity:0;transform:translateY(10px)}
+to{opacity:1;transform:translateY(0)}
+}
+@keyframes singen{to{transform:translateY(-3px)}
+}
+@media(max-width:360px){#app{padding-left:14px;padding-right:14px}
+.kindkarte{grid-template-columns:113px 1fr 30px;padding-left:13px;padding-right:13px}
+.tierkreis{width:110px;height:130px}
+.tierkreis .tier{width:125px}
+.kindname{font-size:20px}
+.spielsteuerung{gap:5px}
+.spielsteuerung .bildknopf{min-width:0}
+.bereichtext strong{font-size:12px}
+.bereichsymbol,.bereichsymbol .icon{width:40px;height:40px}
+.mund-bild{width:73px}
+.spielkarte span{font-size:19px}
+.punkt{width:32px;height:32px}
+}
+@media(min-height:790px){.spielschirm{padding-top:35px;padding-bottom:25px}
+.buehne{margin-top:24px;margin-bottom:25px}
+.spielsteuerung .bildknopf{min-height:120px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}
+.brosse{animation:putzen 1.8s ease-in-out infinite alternate!important}
+.konfetti{display:none}
+}
+
